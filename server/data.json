@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "1770668154311",
+      "username": "mratul21",
+      "passwordHash": "$2b$10$PEBmaA0PRy/Jqc1wYVMepel7yGcD1fwoCTr0VYiT1JB2jdIdczrsi"
+    },
+    {
+      "id": "1770669883912",
+      "username": "Shivam",
+      "passwordHash": "$2b$10$JRp8wEd6t8DFPdxeVA3TX.i2TBkqf7/i60fCuzunq7jOI5TWpDIYS"
+    }
+  ],
+  "sessions": {}
+}
